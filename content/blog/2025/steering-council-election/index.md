@@ -24,7 +24,7 @@ fewer than in previous years, but they didn't all wait until the last three days
 2023 and 2024.
 
 This year we're also using a new voting system: with
-["Multi-winner Bloc STAR"](https://www.starvoting.org/multi_winner) you give between 0-6
+["Multi-winner Bloc STAR"](https://www.starvoting.org/multi_winner) you give between 0-5
 stars per candidate.
 
 If you're in the core team, remember to vote by Friday!

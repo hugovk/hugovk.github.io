@@ -26,7 +26,7 @@ statements and [PEP 13](https://peps.python.org/pep-0013/) for more on Python la
 governance.
 
 This is our second year using a new voting system: with
-["Multi-winner Bloc STAR"](https://www.starvoting.org/multi_winner) you give between 0-6
+["Multi-winner Bloc STAR"](https://www.starvoting.org/multi_winner) you give between 0-5
 stars per candidate.
 
 If you're in the core team, remember to vote by 16th December!
