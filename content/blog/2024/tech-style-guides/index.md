@@ -26,6 +26,7 @@ And some other style guides:
 - [Wikipedia Manual of Style](https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style)
 - [Mailchimp Content Style Guide](https://styleguide.mailchimp.com/)
   - [Writing for Accessibility](https://styleguide.mailchimp.com/writing-for-accessibility/)
+- [and more with a comparison](https://vale.sh/guides)
 - [and more](https://english.meta.stackexchange.com/a/2579/9001)
 
 More on style guides:
