@@ -36,6 +36,9 @@ jobs:
       - uses: j178/prek-action@44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d # v3.1.0
 ```
 
+However, this only pinned top-level actions, and not the actions used by those actions.
+The lockfile also pins those transitive actions.
+
 Here's how I set up lockfiles.
 
 ## Install
@@ -119,9 +122,9 @@ GitHub also
 in CI to ensure it's up-to-date and not corrupt.
 
 They suggest copying this
-[`verify-lockfile.yml`](https://github.com/github/gh-actions-lock/blob/main/.github/workflows/verify-lockfile.yml)
-into your repo. I decided to put it into my existing lint workflow, but in its own job
-so it runs independently and in parallel:
+[`verify-lockfile.yml`](https://github.com/github/gh-actions-lock#quickstart) into your
+repo. I decided to put it into my existing lint workflow, but in its own job so it runs
+independently and in parallel:
 
 ```yaml
 name: Lint
@@ -155,18 +158,18 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - run: gh extension install github/gh-actions-lock --pin v0.4.1
-      - run: gh actions-lock --verify
+      - uses: github/gh-actions-lock@verify/v0.5.1
 ```
 
-Note I'm using the lightweight `ubuntu-slim` runner here. Also, it's pinning to v0.4.1;
-we'll have to update that at some point or figure out a way to automate it. That's for
-another time.
+I'm using the lightweight `ubuntu-slim` runner here.
 
-Don't forget that we just modified the actions in a workflow, so need to relock with
-`gh actions-lock`. Nothing actually changes if adding to `lint.yml` because it's already
-locking `actions/checkout`. But if you created a new file like `verify-lockfile.yml`,
-you'll need to relock for that. The CI will let you know.
+Don't forget that we just modified the actions in a workflow, so we need to relock with
+`gh actions-lock`. And if you created a new file like `verify-lockfile.yml`, you'll need
+to relock for that. The CI will remind you.
+
+Note Dependabot can update an action with an unusual tag like `verify/vX.Y.Z`, but
+Renovate cannot yet. Keep an eye on
+[renovatebot/renovate#45418](https://github.com/renovatebot/renovate/discussions/45418#discussioncomment-19918568).
 
 ## zizmor
 
@@ -198,6 +201,11 @@ OK, commit and push!
 - [python/release-tools#477](https://github.com/python/release-tools/pull/477)
 - [python/miss-islington#758](https://github.com/python/miss-islington/pull/758)
 - [python/cpython#161811](https://github.com/python/cpython/pull/161811)
+
+## Update
+
+- 2025-12-14: Note lockfiles lock transitive actions. Replace `gh actions-lock` with
+  ` github/gh-actions-lock` in validation CI.
 
 ---
 
