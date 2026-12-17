@@ -3,8 +3,9 @@ title: "Steering Council results"
 date: "2025-12-13T14:40:12Z"
 tags: ["Python", "steering-council", "election", "chart"]
 featureAlt:
-  "Chart showing the members of each council over time. This is the fifth year Pablo,
-  fourth for Greg third for Emily, second (in a row) for Barry and first for Donghee."
+  "Chart showing the members of each council over time. This is the sixth year for Barry
+  and third in a row, sixth for Thomas after a year break, sixth for Pablo, second for
+  Donghee and first for Savannah."
 ---
 
 The [Python Steering Council 2026](https://peps.python.org/pep-8107/) election
