@@ -2,13 +2,13 @@ version: 7
 platforms:
 - name: linux-64
   virtual-packages:
-  - __unix=0
+  - __unix=0=0
   - __linux=4.18
   - __glibc=2.28
   - __archspec=0=x86_64
 - name: osx-arm64
   virtual-packages:
-  - __unix=0
+  - __unix=0=0
   - __osx=13.0
   - __archspec=0=m1
 - name: win-64
@@ -21,35 +21,35 @@ environments:
     - url: https://conda.anaconda.org/conda-forge/
     packages:
       linux-64:
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/hugo-0.170.1-ha770c72_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/hugo-0.173.1-hfc2019e_0.conda
       osx-arm64:
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/hugo-0.170.1-hc634807_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/hugo-0.173.1-h2ef8fd1_0.conda
       win-64:
-      - conda: https://conda.anaconda.org/conda-forge/win-64/hugo-0.170.1-h57928b3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/hugo-0.173.1-h11686cb_0.conda
 packages:
-- conda: https://conda.anaconda.org/conda-forge/linux-64/hugo-0.170.1-ha770c72_0.conda
-  sha256: fd67940b440d961f854d619a6de1f4e9d342852a69f9dae95b8fdc63253b2761
-  md5: fd438eb78b44dd97d80ea34d1abe7877
+- conda: https://conda.anaconda.org/conda-forge/linux-64/hugo-0.173.1-hfc2019e_0.conda
+  sha256: 54e8ca9187597c01fc3f699030f3ae521c5b443e8608e45a1be356fc6c35df66
+  md5: eefe36f212e402d55256c0083b6d8330
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 27170294
-  timestamp: 1794962919965
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/hugo-0.170.1-hc634807_0.conda
-  sha256: 4da9c86db3766b28e09717a0b756cbd7ee551a0c0122497827d31ac2cd3ddbbd
-  md5: d2d715cd888fead9790a164449d050c9
+  size: 30687762
+  timestamp: 1798144191587
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/hugo-0.173.1-h2ef8fd1_0.conda
+  sha256: ac4582725a014bfe1ab1b19ce8f5193ef07606df533490e4878b40a38de10e99
+  md5: b3ab9355feec36708ecf45ed9f64411f
   depends:
   - __osx >=13.0
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 24405832
-  timestamp: 1794962820077
-- conda: https://conda.anaconda.org/conda-forge/win-64/hugo-0.170.1-h57928b3_0.conda
-  sha256: 0c1ed2edabe7ecc8420d36adcc8af7b1ee6f44fead492eff99dbf84cc097dd0f
-  md5: 3b799c30657f1541860862ef893b44ba
+  size: 27959300
+  timestamp: 1798144194857
+- conda: https://conda.anaconda.org/conda-forge/win-64/hugo-0.173.1-h11686cb_0.conda
+  sha256: 6ac2b577b7e268d0c3af5319517d81685a362cffb3f5df05c4182b82fd27f776
+  md5: 71eb01a8e34df4938cb8a3c900679626
   license: Apache-2.0
   license_family: APACHE
   run_exports: {}
-  size: 25733331
-  timestamp: 1794963049866
+  size: 29160222
+  timestamp: 1798144191173
